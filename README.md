@@ -1,16 +1,51 @@
-# React + Vite
+# Project Name  
+_A short tagline or one-liner describing what this project does._
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Table of Contents  
+- [About](#about)  
+- [Features](#features)  
+- [Getting Started](#getting-started)  
+  - [Prerequisites](#prerequisites)  
+  - [Installation](#installation)  
+- [Usage](#usage)  
+- [Configuration](#configuration)  
+- [Demo / Screenshots](#demo-screenshots)  
+- [Roadmap](#roadmap)  
+- [Contributing](#contributing)  
+- [License](#license)  
+- [Acknowledgements](#acknowledgements)  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## About  
+Explain the motivation behind the project, the problem it solves, and any high-level description of how it solves it.  
+For example:  
+> This project aims to provide a flexible booking/calendar platform for service-based businesses, built with Next.js + Firestore + Tailwind CSS.
 
-## React Compiler
+## Features  
+List the main features of the project. For example:  
+- User registration & authentication (email/password, OAuth)  
+- Role-based access (admins, owners, users)  
+- Business/service management (create businesses, services, availability)  
+- Booking workflow (select business → service → time slot → payment)  
+- Responsive UI (mobile + desktop)  
+- Environment configuration (via `.env.local`, `.env.production`, etc.)  
+- Continuous deployment (Vercel) & CI/CD pipeline  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started  
+### Prerequisites  
+List what’s required to run the project locally. For example:  
+- Node.js (v16 or higher)  
+- Yarn or npm  
+- A Firebase project with Firestore, Auth & Functions enabled  
+- Environment variables (see [Configuration](#configuration))  
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation  
+Step-by-step instructions to get the development environment running:  
+```bash
+git clone https://github.com/your-username/your-repo.git  
+cd your-repo  
+yarn install         # or npm install  
+cp .env.example .env.local  
+# edit .env.local with your Firebase & other config  
+yarn dev             # or npm run dev  
